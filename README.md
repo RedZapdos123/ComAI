@@ -1,4 +1,4 @@
-# SafeMate: AI Safety and Empathy Tools:
+# SafeMate: AI Safety & Empathy Tools:
 
 A MERN stack application combining three AI-powered features for online safety and empathy:
 
@@ -17,11 +17,23 @@ A MERN stack application combining three AI-powered features for online safety a
 - Word-level diff highlighting in yellow:
 - Pre and post moderation checks:
 
-### AI Companion:
+![SafeText AI Rewrite Mode](./visuals/SafeMateSafeTextAIRewriteProfanityTextWithReason.png)
+The rewrite mode transforms offensive text into respectful communication, providing a clear explanation for the changes.
+
+![SafeText AI Filter Mode](./visuals/SafeMateSafeTextAIFilterForProfanityTextWithReason.png)
+The filter mode removes profane content and explains why it was flagged, helping users understand the impact of their words.
+
+### AI-Companion:
 - Empathetic chat with mood selection (empathy, mindfulness, motivation):
 - Crisis detection with automatic resource display:
 - Real-time chat interface with beautiful UI:
 - Quick action buttons for common needs:
+
+![AI-Companion Empathy Mode](./visuals/SafeMateAICompanionEmpathyMode.png)
+The AI Companion's empathy mode offers supportive and understanding responses to users seeking emotional comfort.
+
+![AI-Companion Motivation Mode](./visuals/SafeMateAICompanionMotivationMode.png)
+The motivation mode provides encouraging words and positive reinforcement to help users stay motivated.
 
 ### StoryShield:
 - Generate interactive branching stories about online safety:
@@ -29,10 +41,16 @@ A MERN stack application combining three AI-powered features for online safety a
 - Story history tracking:
 - Educational content about digital citizenship:
 
+![StoryShield Online Harassment Story](./visuals/SafeMateStorySheildOnlineHarassmentOnRedditStory.png)
+StoryShield presents interactive stories that teach users how to handle difficult online situations like harassment.
+
+![StoryShield Moral Section](./visuals/SafeMateStoryShieldEndMoralSection.png)
+Each story concludes with a moral that summarizes the key lessons learned, reinforcing positive online behavior.
+
 ## Tech Stack:
 
 - **Frontend**: React 18 + Vite:
-- **Styling**: Tailwind CSS (Blue and Yellow theme):
+- **Styling**: Tailwind CSS (Blue & Yellow theme):
 - **Backend**: Node.js + Express:
 - **Database**: MongoDB (optional: works without persistence):
 - **AI**: Google Gemini API:
@@ -112,7 +130,7 @@ The client will start on `http://localhost:5173`:
 
 ## Color Theme:
 
-The application uses a beautiful **Blue and Yellow** color scheme:
+The application uses a beautiful **Blue & Yellow** color scheme:
 
 - **Primary (Blue)**: Navigation, SafeText, buttons:
 - **Accent (Yellow)**: Highlights, AI-Companion, interactive elements:
@@ -207,7 +225,7 @@ Generate or continue story:
 - Do NOT rely on this tool for medical, legal, or crisis support:
 - The moderation system is basic and for demo purposes:
 - If experiencing a mental health emergency, contact qualified professionals:
-- Crisis resources: 988 Suicide and Crisis Lifeline (US), local emergency services:
+- Crisis resources: 988 Suicide & Crisis Lifeline (US), local emergency services:
 
 ## Getting a Gemini API Key:
 

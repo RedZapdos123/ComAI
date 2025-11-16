@@ -50,29 +50,33 @@ Before you begin, ensure you have the following installed on your system:
 - **CORS Protection**: Cross-Origin Resource Sharing is configured to allow requests only from the specified client origin.
 - **Helmet.js**: The application uses Helmet.js to set various security-related HTTP headers.
 
-## Visual Demonstrations:
+## Using the Application:
 
-![SafeText Rewrite](../visuals/SafeMateSafeTextAIRewriteProfanityTextWithReason.png)
+### SafeText AI Feature:
+SafeText AI helps users communicate more respectfully by rewriting or filtering offensive text. Simply enter your text, choose between rewrite or filter mode, and the AI will process it accordingly.
 
-This screenshot shows how a rewritten text is presented in the client interface.
+![SafeText AI Rewrite Feature](../visuals/SafeMateSafeTextAIRewriteProfanityTextWithReason.png)
 
-![SafeText Filter](../visuals/SafeMateSafeTextAIFilterForProfanityTextWithReason.png)
+The rewrite mode transforms offensive language into respectful communication while explaining the reasoning behind each change.
 
-This screenshot shows the SafeText filter removing or masking harmful content.
+### AI-Companion Feature:
+The AI-Companion offers emotional support through different mood modes. Select empathy, mindfulness, or motivation mode and chat with the AI for personalized guidance.
 
-![AI Companion Empathy Mode](../visuals/SafeMateAICompanionEmpathyMode.png)
+![AI-Companion Empathy Mode](../visuals/SafeMateAICompanionEmpathyMode.png)
 
-This screenshot shows a sample empathetic reply from the AI-Companion.
+The empathy mode provides compassionate responses to help users feel understood and supported during emotional challenges.
 
-![AI Companion Motivation Mode](../visuals/SafeMateAICompanionMotivationMode.png)
+![AI-Companion Motivation Mode](../visuals/SafeMateAICompanionMotivationMode.png)
 
-This screenshot shows the AI-Companion in motivation mode with suggested replies.
+The motivation mode offers encouraging messages and practical advice to inspire positive action and personal growth.
 
-![StoryShield Example](../visuals/SafeMateStorySheildOnlineHarassmentOnRedditStory.png)
+### StoryShield Feature:
+StoryShield creates interactive stories that teach online safety through engaging narratives. Make choices throughout the story and learn about the consequences of different actions.
 
-This screenshot shows a StoryShield scenario with choices for the user.
+![StoryShield Interactive Story](../visuals/SafeMateStorySheildOnlineHarassmentOnRedditStory.png)
 
-![StoryShield End Moral](../visuals/SafeMateStoryShieldEndMoralSection.png)
+StoryShield presents realistic scenarios about online challenges such as cyberbullying and harassment to build awareness and empathy.
 
-This screenshot shows the StoryShield end node with the moral and educational notes.
+![StoryShield Moral Lesson](../visuals/SafeMateStoryShieldEndMoralSection.png)
 
+Each story concludes with a moral section that reinforces key lessons about online safety and the importance of respectful digital citizenship.

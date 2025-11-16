@@ -22,6 +22,10 @@ This endpoint is used to rewrite or filter offensive text using the SafeText AI 
 #### Response:
 The endpoint returns a JSON object containing the processed text and any relevant metadata.
 
+![SafeText API Rewrite Example](../visuals/SafeMateSafeTextAIRewriteProfanityTextWithReason.png)
+
+The rewrite endpoint transforms offensive language into respectful alternatives with explanations of the changes made.
+
 ## Chat Endpoint:
 
 ### POST `/api/chat`:
@@ -43,6 +47,10 @@ This endpoint facilitates communication with the AI-Companion. It accepts a user
 
 #### Response:
 The endpoint returns a JSON object containing the AI's response and the current session ID.
+
+![AI-Companion Chat Examples](../visuals/SafeMateAICompanionEmpathyMode.png)
+
+The chat endpoint supports different mood modes to provide personalized emotional support and guidance to users.
 
 ## Story Endpoint:
 
@@ -72,17 +80,6 @@ This endpoint is used to generate or continue an interactive story with the Stor
 #### Response:
 The endpoint returns a JSON object containing the next story node, including the text and available choices.
 
-## Visual Demonstrations:
+![StoryShield Interactive Stories](../visuals/SafeMateStorySheildOnlineHarassmentOnRedditStory.png)
 
-![SafeText Rewrite](../visuals/SafeMateSafeTextAIRewriteProfanityTextWithReason.png)
-
-This screenshot shows the SafeText rewrite response displayed to the user.
-
-![SafeText Filter](../visuals/SafeMateSafeTextAIFilterForProfanityTextWithReason.png)
-
-This screenshot shows the SafeText filter result and the moderation reason.
-
-![AI Companion Conversation](../visuals/SafeMateAICompanionEmpathyMode.png)
-
-This screenshot shows the chat UI and the AI reply returned by `/api/chat`.
-
+The story endpoint generates interactive narratives with branching paths that teach online safety concepts through engaging storytelling and moral lessons.

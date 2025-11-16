@@ -42,13 +42,3 @@ To run the application, you will need to start both the backend server and the f
 2.  **Navigate to the Client Directory**: Change your directory to the `client` folder.
 3.  **Start the Client**: Execute the command `npm run dev`. This will start the Vite development server for the client application.
 4.  **Access the Application**: You can now open your web browser and navigate to `http://localhost:5173` to use the SafeMate application.
-
-## Visual Demonstrations:
-
-![SafeText Rewrite](../visuals/SafeMateSafeTextAIRewriteProfanityTextWithReason.png)
-
-This screenshot shows the SafeText rewrite screen used during development and testing.
-
-![AI Companion Conversation](../visuals/SafeMateAICompanionEmpathyMode.png)
-
-This screenshot shows the AI-Companion chat UI as seen during local development.
