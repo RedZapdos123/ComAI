@@ -1,0 +1,105 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* SafeMate Theme - Yellow & Orange Color Palette */
+@layer base {
+  :root {
+    /* Primary Colors - Yellow Palette (Dominant) */
+    --primary-yellow: #FFB000;
+    --primary-yellow-hover: #E69D00;
+    --primary-yellow-light: #FFC933;
+    --primary-yellow-dark: #CC8D00;
+    
+    /* Accent Colors - Orange Palette */
+    --accent-orange: #FF8B35;
+    --accent-orange-hover: #E67A25;
+    --accent-orange-light: #FFA560;
+    --accent-orange-dark: #CC6F1C;
+    
+    /* Neutral Colors */
+    --bg-gray: #DAE0E6;
+    --card-white: #FFFFFF;
+    --border-light: #EDEFF1;
+    --text-dark: #1C1C1C;
+    --text-secondary: #7C7C7C;
+    --hover-gray: #F6F7F8;
+    
+    /* Status Colors */
+    --success-green: #46A35E;
+    --warning-yellow: #FFD700;
+    --error-red: #FF4500;
+  }
+  
+  * {
+    @apply transition-colors duration-200;
+  }
+  
+  body {
+    @apply bg-[#DAE0E6] text-[#1C1C1C];
+  }
+}
+
+/* Component Styles */
+@layer components {
+  /* Card Style */
+  .card {
+    @apply bg-white rounded-md border border-[#EDEFF1] shadow-sm hover:border-[#D7DADC] transition-all;
+  }
+
+  .card-gray {
+    @apply bg-[#F6F7F8] rounded border border-[#EDEFF1];
+  }
+
+  /* Button Styles */
+  .btn-primary {
+    @apply bg-[#FFB000] hover:bg-[#E69D00] text-white font-bold py-2 px-4 rounded-full transition-all transform hover:scale-105 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-secondary {
+    @apply bg-[#FF8B35] hover:bg-[#E67A25] text-white font-bold py-2 px-4 rounded-full transition-all transform hover:scale-105 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-outline {
+    @apply border-2 border-[#FFB000] text-[#FFB000] hover:bg-[#FFB000] hover:text-white font-bold py-2 px-4 rounded-full transition-all;
+  }
+
+  /* Avatar */
+  .avatar {
+    @apply w-8 h-8 rounded-full bg-gradient-to-br from-[#FFB000] to-[#FF8B35] flex items-center justify-center text-white font-bold text-sm;
+  }
+
+  .avatar-sm {
+    @apply w-6 h-6 rounded-full bg-gradient-to-br from-[#FFB000] to-[#FF8B35] flex items-center justify-center text-white font-bold text-xs;
+  }
+
+  /* Badge */
+  .badge {
+    @apply inline-flex items-center px-2 py-1 rounded-full text-xs font-bold bg-[#FFB000] text-white;
+  }
+}
+
+/* Custom scrollbar */
+@layer utilities {
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  
+  .custom-scrollbar::-webkit-scrollbar-track {
+    @apply bg-[#F6F7F8] rounded;
+  }
+  
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    @apply bg-[#FFB000] rounded hover:bg-[#E69D00];
+  }
+}
+
+/* Loading spinner */
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.spinner {
+  animation: spin 1s linear infinite;
+}
