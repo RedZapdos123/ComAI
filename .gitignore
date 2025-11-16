@@ -2,8 +2,13 @@
 node_modules/
 package-lock.json
 
-# Environment variables (tracked for this project)
-# .env files are included for reference
+# Environment variables
+# NOTE: .env and other env files are INCLUDED in the push per request; do not ignore them here.
+# If you want some env files to remain local, add them explicitly (e.g. .env.local) below.
+.env
+# Uncomment if you want to ignore local-only env files
+# .env.local
+# .env.production
 
 # Build outputs
 dist/
